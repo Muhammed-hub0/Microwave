@@ -18,9 +18,10 @@
     "lastGood": "2026-12-06",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-03"
+    "lastSeenOut": "2026-12-06",
+    "outOfStockSince": "2026-12-06"
   },
   {
     "asin": "B0CX5Z9V2D",
@@ -63,7 +64,7 @@
     "lastGood": "2026-11-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-22",
     "lastSeenOut": "2026-12-06"
@@ -109,7 +110,7 @@
     "lastGood": "2026-11-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-22",
     "lastSeenOut": "2026-12-06"
@@ -133,7 +134,7 @@
     "lastGood": "2026-12-04",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-06"
@@ -157,7 +158,7 @@
     "lastGood": "2026-12-04",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-06",
     "outOfStockSince": "2026-12-05"
@@ -403,9 +404,10 @@
     "lastGood": "2026-12-06",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-04"
+    "lastSeenOut": "2026-12-06",
+    "outOfStockSince": "2026-12-06"
   },
   {
     "asin": "B0BD28SYRD",
@@ -426,7 +428,7 @@
     "lastGood": "2026-12-02",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-06"
@@ -530,7 +532,7 @@
     "title": "EGA microwave oven 25L digital display 5 power levels 900W EG 25 SDG",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "",
-    "price": 4207.72,
+    "price": 3786.95,
     "img": "https://m.media-amazon.com/images/I/31h9L3dLVSL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DS927P6Q?tag=fineartslab-21",
     "active": true,
@@ -626,7 +628,7 @@
     "lastGood": "2026-12-02",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-06"
@@ -694,7 +696,7 @@
     "lastGood": "2026-12-04",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-06",
     "outOfStockSince": "2026-12-05"
@@ -718,7 +720,7 @@
     "lastGood": "2026-12-01",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-06"
@@ -941,7 +943,7 @@
     "lastGood": "2026-11-23",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-06"
@@ -965,7 +967,7 @@
     "lastGood": "2026-11-27",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-06"
@@ -1115,7 +1117,7 @@
     "title": "KENWOOD 25L Microwave Oven with Grill, Digital Display, 5 Power Levels, Defrost Function, Stainless Steel, Auto Menu, 95 Minutes Timer, Clock Function 800W MWM25.000BK Black/Silver",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "",
-    "price": 9566,
+    "price": 7849,
     "img": "https://m.media-amazon.com/images/I/41ZndQDSjdL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08Z8DFFGF?tag=fineartslab-21",
     "active": true,
@@ -1189,7 +1191,7 @@
     "lastGood": "2026-11-29",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-06",
     "outOfStockSince": "2026-11-29"
@@ -1347,7 +1349,7 @@
     "lastGood": "2026-12-04",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-06"
@@ -1415,7 +1417,7 @@
     "lastGood": "2026-11-22",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-06"
@@ -1505,7 +1507,7 @@
     "lastGood": "2026-11-27",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-06"
@@ -1574,7 +1576,7 @@
     "lastGood": "2026-11-22",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-06",
     "outOfStockSince": "2026-11-23"
@@ -1620,7 +1622,7 @@
     "lastGood": "2026-11-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-22",
     "lastSeenOut": "2026-12-06"
@@ -1667,7 +1669,7 @@
     "lastGood": "2026-12-03",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-06"
@@ -1691,7 +1693,7 @@
     "lastGood": "2026-12-03",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-06",
     "outOfStockSince": "2026-12-04"
@@ -1760,7 +1762,7 @@
     "lastGood": "2026-11-27",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-06"
@@ -1874,7 +1876,7 @@
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-06",
     "outOfStockSince": "2026-12-04"
@@ -1935,7 +1937,7 @@
     "title": "Fresh Solo Microwave Oven 20L 700W Mechanical Control with Defrost Function, Black – FMW-20MC-BM",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "",
-    "price": 4249,
+    "price": 4074,
     "img": "https://m.media-amazon.com/images/I/21aby7-I7yL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H971ZP4L?tag=fineartslab-21",
     "active": true,
@@ -1965,7 +1967,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-06",
     "outOfStockSince": "2026-12-04"
@@ -1981,7 +1983,7 @@
     "title": "Fresh Microwave Digital Grill 25 L black/FMW-25KCG-BW",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "",
-    "price": 6289.87,
+    "price": 5870,
     "img": "https://m.media-amazon.com/images/I/31OcjqRl1pL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FY3JCNH4?tag=fineartslab-21",
     "active": true,
@@ -2003,7 +2005,7 @@
     "title": "Jac 2002 Microwave 20 Liters Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "",
-    "price": 3710,
+    "price": 3718.9,
     "img": "https://m.media-amazon.com/images/I/41q31kjmvML._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0119JLVNU?tag=fineartslab-21",
     "active": true,
@@ -2099,7 +2101,7 @@
     "lastGood": "2026-11-22",
     "source": "search",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-22",
     "lastSeenOut": "2026-12-06"
@@ -2345,7 +2347,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 15,
+    "oosCount": 16,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-06"
