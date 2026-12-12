@@ -18,7 +18,7 @@
     "lastGood": "2026-12-08",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-12",
     "outOfStockSince": "2026-12-08"
@@ -64,7 +64,7 @@
     "lastGood": "2026-11-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 37,
+    "oosCount": 38,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-22",
     "lastSeenOut": "2026-12-12"
@@ -80,7 +80,7 @@
     "title": "ATA Microwave -MW20LN002-20 Liter Capacity",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "",
-    "price": 3600,
+    "price": 3883,
     "img": "https://m.media-amazon.com/images/I/514ztaxV-RL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DNFJ6L7B?tag=fineartslab-21",
     "active": true,
@@ -110,7 +110,7 @@
     "lastGood": "2026-11-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 37,
+    "oosCount": 38,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-22",
     "lastSeenOut": "2026-12-12"
@@ -126,7 +126,7 @@
     "title": "Fresh FMW-20MC-S Microwave Oven, 700 W, 20 Liters - Silver",
     "warranty": "15 يوم إرجاع مجاني من أمازون | ضمان سنة من الوكيل",
     "ship": "",
-    "price": 4074,
+    "price": 4100,
     "img": "https://m.media-amazon.com/images/I/31rqBpoVV4L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B093FT4SHL?tag=fineartslab-21",
     "active": true,
@@ -157,7 +157,7 @@
     "lastGood": "2026-12-04",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-12",
     "outOfStockSince": "2026-12-05"
@@ -336,9 +336,10 @@
     "lastGood": "2026-12-12",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-02"
+    "lastSeenOut": "2026-12-12",
+    "outOfStockSince": "2026-12-12"
   },
   {
     "asin": "B09KVGFX85",
@@ -403,7 +404,7 @@
     "lastGood": "2026-12-09",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-12",
     "outOfStockSince": "2026-12-10"
@@ -427,7 +428,7 @@
     "lastGood": "2026-12-02",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 15,
+    "oosCount": 16,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-12"
@@ -539,7 +540,7 @@
     "lastGood": "2026-12-07",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-12"
@@ -629,7 +630,7 @@
     "lastGood": "2026-12-02",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 15,
+    "oosCount": 16,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-12"
@@ -697,9 +698,10 @@
     "lastGood": "2026-12-12",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-10"
+    "lastSeenOut": "2026-12-12",
+    "outOfStockSince": "2026-12-12"
   },
   {
     "asin": "B083XV57QN",
@@ -720,7 +722,7 @@
     "lastGood": "2026-12-01",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-12"
@@ -943,7 +945,7 @@
     "lastGood": "2026-11-23",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 33,
+    "oosCount": 34,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-12"
@@ -1190,7 +1192,7 @@
     "lastGood": "2026-11-29",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-12",
     "outOfStockSince": "2026-11-29"
@@ -1348,7 +1350,7 @@
     "lastGood": "2026-12-04",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-12"
@@ -1364,7 +1366,7 @@
     "title": "Xiaomi Microwave Oven EU",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "",
-    "price": 9499,
+    "price": 9699,
     "img": "https://m.media-amazon.com/images/I/31SYS+FzGUL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DDQGHWMQ?tag=fineartslab-21",
     "active": true,
@@ -1416,7 +1418,7 @@
     "lastGood": "2026-11-22",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-12"
@@ -1506,7 +1508,7 @@
     "lastGood": "2026-11-27",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-12"
@@ -1620,7 +1622,7 @@
     "lastGood": "2026-11-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 37,
+    "oosCount": 38,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-22",
     "lastSeenOut": "2026-12-12"
@@ -1639,15 +1641,14 @@
     "price": 12975,
     "img": "https://m.media-amazon.com/images/I/21cFBFe+6TL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B094HJ4JSH?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-19",
-    "lastGood": "2026-12-09",
+    "lastGood": "2026-12-12",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 4,
-    "reason": "out-of-stock",
-    "lastSeenOut": "2026-12-12",
-    "outOfStockSince": "2026-12-09"
+    "oosCount": 0,
+    "reason": null,
+    "lastSeenOut": "2026-12-12"
   },
   {
     "asin": "B0B75CGN37",
@@ -1668,7 +1669,7 @@
     "lastGood": "2026-12-03",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-12"
@@ -1692,7 +1693,7 @@
     "lastGood": "2026-12-03",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-12",
     "outOfStockSince": "2026-12-04"
@@ -1708,7 +1709,7 @@
     "title": "LG 42 Liter Neo Chef Inverter Microwave with Grill (MH8265CIS) - Grey",
     "warranty": "15 يوم إرجاع مجاني من أمازون | ضمان دولي",
     "ship": "",
-    "price": 13490,
+    "price": 13299.95,
     "img": "https://m.media-amazon.com/images/I/31QNSskUpiL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0B1YRH6G5?tag=fineartslab-21",
     "active": true,
@@ -1761,7 +1762,7 @@
     "lastGood": "2026-11-27",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-12"
@@ -1785,9 +1786,10 @@
     "lastGood": "2026-12-12",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-11-26"
+    "lastSeenOut": "2026-12-12",
+    "outOfStockSince": "2026-12-12"
   },
   {
     "asin": "B0GWRB5FGF",
@@ -1875,7 +1877,7 @@
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-12",
     "outOfStockSince": "2026-12-04"
@@ -1894,13 +1896,13 @@
     "price": 6399,
     "img": "https://m.media-amazon.com/images/I/31bW4WLapbL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FQ61H8RT?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-22",
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-12"
   },
@@ -1923,7 +1925,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-12",
     "outOfStockSince": "2026-12-08"
@@ -1939,7 +1941,7 @@
     "title": "Fresh Solo Microwave Oven 20L 700W Mechanical Control with Defrost Function, Black – FMW-20MC-BM",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "",
-    "price": 3974,
+    "price": 4100,
     "img": "https://m.media-amazon.com/images/I/21aby7-I7yL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H971ZP4L?tag=fineartslab-21",
     "active": true,
@@ -1969,7 +1971,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-12",
     "outOfStockSince": "2026-12-08"
@@ -2029,7 +2031,7 @@
     "title": "Toshiba Microwave ML3-EM45PFI(MB), Origin Inverter, Easy Max, Auto Defrost, Smart Sensor Cook, 45Liter, Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "",
-    "price": 9399,
+    "price": 9349,
     "img": "https://m.media-amazon.com/images/I/31gdrJAk5+L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FMQD7D7R?tag=fineartslab-21",
     "active": true,
@@ -2103,7 +2105,7 @@
     "lastGood": "2026-11-22",
     "source": "search",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-22",
     "lastSeenOut": "2026-12-12"
@@ -2349,7 +2351,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-12"
@@ -2483,7 +2485,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-12"
