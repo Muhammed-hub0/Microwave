@@ -18,7 +18,7 @@
     "lastGood": "2026-12-08",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-08"
@@ -64,7 +64,7 @@
     "lastGood": "2026-11-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 42,
+    "oosCount": 43,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-22",
     "lastSeenOut": "2026-12-16"
@@ -110,7 +110,7 @@
     "lastGood": "2026-11-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 42,
+    "oosCount": 43,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-22",
     "lastSeenOut": "2026-12-16"
@@ -157,7 +157,7 @@
     "lastGood": "2026-12-04",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-05"
@@ -173,7 +173,7 @@
     "title": "Sokany Microwave Oven, 20L 1100W, SK-10132",
     "warranty": "15 يوم إرجاع مجاني من أمازون | ضمان سنة من الوكيل",
     "ship": "",
-    "price": 4341.09,
+    "price": 4471.13,
     "img": "https://m.media-amazon.com/images/I/31IThq1YLBL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H2B58BK6?tag=fineartslab-21",
     "active": true,
@@ -261,7 +261,7 @@
     "title": "Castle MW 5020 20L Microwave Oven (Black)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "",
-    "price": 3800,
+    "price": 3499,
     "img": "https://m.media-amazon.com/images/I/31lSH3j7YzL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B091P6LJJN?tag=fineartslab-21",
     "active": true,
@@ -381,7 +381,7 @@
     "lastGood": "2026-12-13",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-16"
@@ -405,7 +405,7 @@
     "lastGood": "2026-12-09",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-10"
@@ -429,7 +429,7 @@
     "lastGood": "2026-12-02",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-16"
@@ -519,7 +519,7 @@
     "lastGood": "2026-12-13",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-16"
@@ -543,7 +543,7 @@
     "lastGood": "2026-12-07",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-16"
@@ -633,7 +633,7 @@
     "lastGood": "2026-12-02",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-16"
@@ -701,7 +701,7 @@
     "lastGood": "2026-12-12",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-12"
@@ -947,7 +947,7 @@
     "lastGood": "2026-11-23",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 38,
+    "oosCount": 39,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-16"
@@ -963,7 +963,7 @@
     "title": "TORNADO Microwave Grill 25 Liter 900 Watt 8 Menus Silver TMD-25GE-S",
     "warranty": "15 يوم إرجاع مجاني من أمازون | ضمان سنة من الوكيل",
     "ship": "",
-    "price": 7649,
+    "price": 7598,
     "img": "https://m.media-amazon.com/images/I/91FkldAn5ZL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CV874WKM?tag=fineartslab-21",
     "active": true,
@@ -1101,13 +1101,13 @@
     "price": 7999,
     "img": "https://m.media-amazon.com/images/I/41ETyEVcHYL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09692VSW8?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-19",
     "lastGood": "2026-12-15",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
@@ -1196,7 +1196,7 @@
     "lastGood": "2026-11-29",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-11-29"
@@ -1354,7 +1354,7 @@
     "lastGood": "2026-12-04",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-16"
@@ -1422,7 +1422,7 @@
     "lastGood": "2026-11-22",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 40,
+    "oosCount": 41,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-16"
@@ -1512,7 +1512,7 @@
     "lastGood": "2026-11-27",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-16"
@@ -1626,7 +1626,7 @@
     "lastGood": "2026-11-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 42,
+    "oosCount": 43,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-22",
     "lastSeenOut": "2026-12-16"
@@ -1673,7 +1673,7 @@
     "lastGood": "2026-12-03",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-16"
@@ -1765,7 +1765,7 @@
     "lastGood": "2026-11-27",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-16"
@@ -1789,7 +1789,7 @@
     "lastGood": "2026-12-12",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-12"
@@ -1880,7 +1880,7 @@
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-04"
@@ -1899,13 +1899,13 @@
     "price": 6399,
     "img": "https://m.media-amazon.com/images/I/31bW4WLapbL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FQ61H8RT?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-22",
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-16"
   },
@@ -1928,7 +1928,7 @@
     "lastGood": "2026-12-14",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-15"
@@ -1974,7 +1974,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-08"
@@ -2353,7 +2353,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-16"
@@ -2487,7 +2487,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-16"
