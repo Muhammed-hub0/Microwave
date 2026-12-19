@@ -18,7 +18,7 @@
     "lastGood": "2026-12-08",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-19",
     "outOfStockSince": "2026-12-08"
@@ -64,7 +64,7 @@
     "lastGood": "2026-11-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 51,
+    "oosCount": 52,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-22",
     "lastSeenOut": "2026-12-19"
@@ -110,7 +110,7 @@
     "lastGood": "2026-11-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 51,
+    "oosCount": 52,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-22",
     "lastSeenOut": "2026-12-19"
@@ -157,7 +157,7 @@
     "lastGood": "2026-12-04",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-19",
     "outOfStockSince": "2026-12-05"
@@ -181,7 +181,7 @@
     "lastGood": "2026-12-17",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-18",
     "lastSeenOut": "2026-12-19"
@@ -338,7 +338,7 @@
     "lastGood": "2026-12-16",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-19",
     "outOfStockSince": "2026-12-16"
@@ -407,7 +407,7 @@
     "lastGood": "2026-12-09",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-19",
     "outOfStockSince": "2026-12-10"
@@ -431,7 +431,7 @@
     "lastGood": "2026-12-02",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-19"
@@ -521,7 +521,7 @@
     "lastGood": "2026-12-13",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-19"
@@ -545,7 +545,7 @@
     "lastGood": "2026-12-07",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-19"
@@ -635,7 +635,7 @@
     "lastGood": "2026-12-02",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-19"
@@ -703,9 +703,10 @@
     "lastGood": "2026-12-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-18"
+    "lastSeenOut": "2026-12-19",
+    "outOfStockSince": "2026-12-19"
   },
   {
     "asin": "B083XV57QN",
@@ -726,7 +727,7 @@
     "lastGood": "2026-12-17",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-19",
     "outOfStockSince": "2026-12-17"
@@ -949,7 +950,7 @@
     "lastGood": "2026-11-23",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 47,
+    "oosCount": 48,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-19"
@@ -1108,7 +1109,7 @@
     "lastGood": "2026-12-15",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-19"
@@ -1198,7 +1199,7 @@
     "lastGood": "2026-11-29",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 33,
+    "oosCount": 34,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-19",
     "outOfStockSince": "2026-11-29"
@@ -1356,7 +1357,7 @@
     "lastGood": "2026-12-04",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-19"
@@ -1424,7 +1425,7 @@
     "lastGood": "2026-11-22",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 49,
+    "oosCount": 50,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-19"
@@ -1514,7 +1515,7 @@
     "lastGood": "2026-11-27",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 37,
+    "oosCount": 38,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-19"
@@ -1628,7 +1629,7 @@
     "lastGood": "2026-11-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 51,
+    "oosCount": 52,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-22",
     "lastSeenOut": "2026-12-19"
@@ -1675,7 +1676,7 @@
     "lastGood": "2026-12-03",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-19"
@@ -1767,7 +1768,7 @@
     "lastGood": "2026-11-27",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 37,
+    "oosCount": 38,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-19"
@@ -1881,7 +1882,7 @@
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-19",
     "outOfStockSince": "2026-12-04"
@@ -1905,7 +1906,7 @@
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-19",
     "outOfStockSince": "2026-12-16"
@@ -1929,7 +1930,7 @@
     "lastGood": "2026-12-14",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-19",
     "outOfStockSince": "2026-12-15"
@@ -1975,7 +1976,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-19",
     "outOfStockSince": "2026-12-08"
@@ -2013,7 +2014,7 @@
     "title": "Jac 2002 Microwave 20 Liters Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "",
-    "price": 3689.9,
+    "price": 3690,
     "img": "https://m.media-amazon.com/images/I/41q31kjmvML._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0119JLVNU?tag=fineartslab-21",
     "active": true,
@@ -2354,7 +2355,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 38,
+    "oosCount": 39,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-19"
@@ -2488,8 +2489,9 @@
     "lastGood": "2026-12-19",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-17"
+    "lastSeenOut": "2026-12-19",
+    "outOfStockSince": "2026-12-19"
   }
 ]
