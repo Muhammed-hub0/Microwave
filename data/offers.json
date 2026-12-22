@@ -10,18 +10,17 @@
     "title": "Oraimo Infiwave Lite Low Noise Operation Microwave Oven OMO-221A",
     "warranty": "15 يوم إرجاع مجاني من أمازون | ضمان سنتين من الوكيل",
     "ship": "",
-    "price": 3719,
+    "price": 3499,
     "img": "https://m.media-amazon.com/images/I/31gIalI4bsL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FY2YDSQY?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-19",
-    "lastGood": "2026-12-08",
+    "lastGood": "2026-12-22",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 31,
-    "reason": "out-of-stock",
-    "lastSeenOut": "2026-12-22",
-    "outOfStockSince": "2026-12-08"
+    "oosCount": 0,
+    "reason": null,
+    "lastSeenOut": "2026-12-22"
   },
   {
     "asin": "B0CX5Z9V2D",
@@ -64,7 +63,7 @@
     "lastGood": "2026-11-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 62,
+    "oosCount": 63,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-22",
     "lastSeenOut": "2026-12-22"
@@ -110,7 +109,7 @@
     "lastGood": "2026-11-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 62,
+    "oosCount": 63,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-22",
     "lastSeenOut": "2026-12-22"
@@ -134,9 +133,10 @@
     "lastGood": "2026-12-22",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-07"
+    "lastSeenOut": "2026-12-22",
+    "outOfStockSince": "2026-12-22"
   },
   {
     "asin": "B0G6X1KSN6",
@@ -157,7 +157,7 @@
     "lastGood": "2026-12-04",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 37,
+    "oosCount": 38,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-05"
@@ -181,7 +181,7 @@
     "lastGood": "2026-12-17",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 15,
+    "oosCount": 16,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-18",
     "lastSeenOut": "2026-12-22"
@@ -263,7 +263,7 @@
     "title": "Castle MW 5020 20L Microwave Oven (Black)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "",
-    "price": 3799,
+    "price": 3992,
     "img": "https://m.media-amazon.com/images/I/31lSH3j7YzL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B091P6LJJN?tag=fineartslab-21",
     "active": true,
@@ -338,7 +338,7 @@
     "lastGood": "2026-12-16",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-16"
@@ -407,7 +407,7 @@
     "lastGood": "2026-12-09",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-10"
@@ -431,7 +431,7 @@
     "lastGood": "2026-12-02",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 40,
+    "oosCount": 41,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-22"
@@ -516,13 +516,13 @@
     "price": 6042,
     "img": "https://m.media-amazon.com/images/I/31+qKhD6zjL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B01LSOAE1Q?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-19",
     "lastGood": "2026-12-22",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-22"
   },
@@ -545,7 +545,7 @@
     "lastGood": "2026-12-07",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 32,
+    "oosCount": 33,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-22"
@@ -635,7 +635,7 @@
     "lastGood": "2026-12-02",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 40,
+    "oosCount": 41,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-22"
@@ -681,7 +681,7 @@
     "lastGood": "2026-12-20",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-20",
     "lastSeenOut": "2026-12-22"
@@ -705,7 +705,7 @@
     "lastGood": "2026-12-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-19"
@@ -729,7 +729,7 @@
     "lastGood": "2026-12-17",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-17"
@@ -952,7 +952,7 @@
     "lastGood": "2026-11-23",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 58,
+    "oosCount": 59,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-22"
@@ -976,7 +976,7 @@
     "lastGood": "2026-12-21",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-22"
@@ -1112,7 +1112,7 @@
     "lastGood": "2026-12-15",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-22"
@@ -1172,7 +1172,7 @@
     "title": "Fresh Digital Solo Microwave, 42 Liter Capacity, Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون | ضمان سنتين من الوكيل",
     "ship": "",
-    "price": 8650,
+    "price": 8700,
     "img": "https://m.media-amazon.com/images/I/31HpkooT4yL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B01LQ8YKR8?tag=fineartslab-21",
     "active": true,
@@ -1202,7 +1202,7 @@
     "lastGood": "2026-11-29",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 44,
+    "oosCount": 45,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-11-29"
@@ -1293,7 +1293,7 @@
     "firstSeen": "2026-11-19",
     "lastGood": "2026-12-22",
     "source": "scrape",
-    "missCount": 0,
+    "missCount": 1,
     "oosCount": 0,
     "reason": null
   },
@@ -1360,7 +1360,7 @@
     "lastGood": "2026-12-04",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 37,
+    "oosCount": 38,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-22"
@@ -1428,7 +1428,7 @@
     "lastGood": "2026-11-22",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 60,
+    "oosCount": 61,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-22"
@@ -1518,7 +1518,7 @@
     "lastGood": "2026-11-27",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 48,
+    "oosCount": 49,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-22"
@@ -1632,7 +1632,7 @@
     "lastGood": "2026-11-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 62,
+    "oosCount": 63,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-22",
     "lastSeenOut": "2026-12-22"
@@ -1679,7 +1679,7 @@
     "lastGood": "2026-12-03",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 39,
+    "oosCount": 40,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-22"
@@ -1726,7 +1726,7 @@
     "lastGood": "2026-12-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -1772,7 +1772,7 @@
     "lastGood": "2026-11-27",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 48,
+    "oosCount": 49,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-22"
@@ -1841,7 +1841,7 @@
     "lastGood": "2026-12-21",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-22"
@@ -1857,7 +1857,7 @@
     "title": "Fresh Microwave Digital 25 L black/FMW-25kc-BW",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "",
-    "price": 5799,
+    "price": 5599,
     "img": "https://m.media-amazon.com/images/I/31-Ql4IfIoL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FY3HMNKP?tag=fineartslab-21",
     "active": true,
@@ -1888,7 +1888,7 @@
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 39,
+    "oosCount": 40,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-04"
@@ -1912,7 +1912,7 @@
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-16"
@@ -1936,7 +1936,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-21"
@@ -1982,7 +1982,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-08"
@@ -2050,7 +2050,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-22"
@@ -2231,7 +2231,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-22"
@@ -2365,7 +2365,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 49,
+    "oosCount": 50,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-22"
@@ -2499,7 +2499,7 @@
     "lastGood": "2026-12-19",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-19"
