@@ -18,7 +18,7 @@
     "lastGood": "2026-12-08",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 30,
+    "oosCount": 31,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-08"
@@ -64,7 +64,7 @@
     "lastGood": "2026-11-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 61,
+    "oosCount": 62,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-22",
     "lastSeenOut": "2026-12-22"
@@ -110,7 +110,7 @@
     "lastGood": "2026-11-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 61,
+    "oosCount": 62,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-22",
     "lastSeenOut": "2026-12-22"
@@ -157,7 +157,7 @@
     "lastGood": "2026-12-04",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-05"
@@ -181,7 +181,7 @@
     "lastGood": "2026-12-17",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-18",
     "lastSeenOut": "2026-12-22"
@@ -338,7 +338,7 @@
     "lastGood": "2026-12-16",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-16"
@@ -407,7 +407,7 @@
     "lastGood": "2026-12-09",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-10"
@@ -431,7 +431,7 @@
     "lastGood": "2026-12-02",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 39,
+    "oosCount": 40,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-22"
@@ -447,7 +447,7 @@
     "title": "JAC MICROWAVE 25L DIGITAL",
     "warranty": "15 يوم إرجاع مجاني من أمازون | ضمان سنة من الوكيل",
     "ship": "",
-    "price": 5398.9,
+    "price": 5199,
     "img": "https://m.media-amazon.com/images/I/21m3UpmxvOL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B096QWF5RX?tag=fineartslab-21",
     "active": true,
@@ -521,9 +521,10 @@
     "lastGood": "2026-12-22",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-20"
+    "lastSeenOut": "2026-12-22",
+    "outOfStockSince": "2026-12-22"
   },
   {
     "asin": "B0DS927P6Q",
@@ -544,7 +545,7 @@
     "lastGood": "2026-12-07",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-22"
@@ -634,7 +635,7 @@
     "lastGood": "2026-12-02",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 39,
+    "oosCount": 40,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-22"
@@ -680,7 +681,7 @@
     "lastGood": "2026-12-20",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-20",
     "lastSeenOut": "2026-12-22"
@@ -704,7 +705,7 @@
     "lastGood": "2026-12-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-19"
@@ -728,7 +729,7 @@
     "lastGood": "2026-12-17",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 15,
+    "oosCount": 16,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-17"
@@ -951,7 +952,7 @@
     "lastGood": "2026-11-23",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 57,
+    "oosCount": 58,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-22"
@@ -970,13 +971,13 @@
     "price": 7598,
     "img": "https://m.media-amazon.com/images/I/91FkldAn5ZL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CV874WKM?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-19",
     "lastGood": "2026-12-21",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-22"
   },
@@ -1111,7 +1112,7 @@
     "lastGood": "2026-12-15",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-22"
@@ -1201,7 +1202,7 @@
     "lastGood": "2026-11-29",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 43,
+    "oosCount": 44,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-11-29"
@@ -1359,7 +1360,7 @@
     "lastGood": "2026-12-04",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-22"
@@ -1427,7 +1428,7 @@
     "lastGood": "2026-11-22",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 59,
+    "oosCount": 60,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-22"
@@ -1517,7 +1518,7 @@
     "lastGood": "2026-11-27",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 47,
+    "oosCount": 48,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-22"
@@ -1601,7 +1602,7 @@
     "title": "Samsung Microwave oven 40 L, Tact & Dial, LED Display, Black (local warranty)",
     "warranty": "15 يوم إرجاع مجاني من أمازون | ضمان سنة من الوكيل",
     "ship": "",
-    "price": 11425,
+    "price": 11399,
     "img": "https://m.media-amazon.com/images/I/31+1GgT68zL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D1SBJDFZ?tag=fineartslab-21",
     "active": true,
@@ -1631,7 +1632,7 @@
     "lastGood": "2026-11-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 61,
+    "oosCount": 62,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-22",
     "lastSeenOut": "2026-12-22"
@@ -1678,7 +1679,7 @@
     "lastGood": "2026-12-03",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 38,
+    "oosCount": 39,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-22"
@@ -1725,7 +1726,7 @@
     "lastGood": "2026-12-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -1771,7 +1772,7 @@
     "lastGood": "2026-11-27",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 47,
+    "oosCount": 48,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-22"
@@ -1840,7 +1841,7 @@
     "lastGood": "2026-12-21",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-22"
@@ -1887,7 +1888,7 @@
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 38,
+    "oosCount": 39,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-04"
@@ -1911,7 +1912,7 @@
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-16"
@@ -1935,7 +1936,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-21"
@@ -1981,7 +1982,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 30,
+    "oosCount": 31,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-08"
@@ -2049,7 +2050,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-22"
@@ -2225,13 +2226,13 @@
     "price": 14669,
     "img": "https://m.media-amazon.com/images/I/21n-iyPXfnL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GJMWKTTW?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-22",
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-22"
   },
@@ -2364,7 +2365,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 48,
+    "oosCount": 49,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-22"
@@ -2498,7 +2499,7 @@
     "lastGood": "2026-12-19",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-19"
