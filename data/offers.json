@@ -18,9 +18,10 @@
     "lastGood": "2026-12-23",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-22"
+    "lastSeenOut": "2026-12-23",
+    "outOfStockSince": "2026-12-23"
   },
   {
     "asin": "B0CX5Z9V2D",
@@ -63,7 +64,7 @@
     "lastGood": "2026-11-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 64,
+    "oosCount": 65,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-22",
     "lastSeenOut": "2026-12-23"
@@ -109,7 +110,7 @@
     "lastGood": "2026-11-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 64,
+    "oosCount": 65,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-22",
     "lastSeenOut": "2026-12-23"
@@ -133,7 +134,7 @@
     "lastGood": "2026-12-22",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-22"
@@ -157,7 +158,7 @@
     "lastGood": "2026-12-04",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 39,
+    "oosCount": 40,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-05"
@@ -181,7 +182,7 @@
     "lastGood": "2026-12-17",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-18",
     "lastSeenOut": "2026-12-23"
@@ -338,7 +339,7 @@
     "lastGood": "2026-12-16",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-16"
@@ -407,7 +408,7 @@
     "lastGood": "2026-12-09",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 30,
+    "oosCount": 31,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-10"
@@ -431,7 +432,7 @@
     "lastGood": "2026-12-02",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 42,
+    "oosCount": 43,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-23"
@@ -521,7 +522,7 @@
     "lastGood": "2026-12-22",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-22"
@@ -545,7 +546,7 @@
     "lastGood": "2026-12-07",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 34,
+    "oosCount": 35,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-23"
@@ -635,7 +636,7 @@
     "lastGood": "2026-12-02",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 42,
+    "oosCount": 43,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-23"
@@ -681,7 +682,7 @@
     "lastGood": "2026-12-20",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-20",
     "lastSeenOut": "2026-12-23"
@@ -700,15 +701,14 @@
     "price": 7079,
     "img": "https://m.media-amazon.com/images/I/41VALN3kauL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FMQ9VVXX?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-19",
-    "lastGood": "2026-12-19",
+    "lastGood": "2026-12-23",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 13,
-    "reason": "out-of-stock",
-    "lastSeenOut": "2026-12-23",
-    "outOfStockSince": "2026-12-19"
+    "oosCount": 0,
+    "reason": null,
+    "lastSeenOut": "2026-12-23"
   },
   {
     "asin": "B083XV57QN",
@@ -729,7 +729,7 @@
     "lastGood": "2026-12-17",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-17"
@@ -745,7 +745,7 @@
     "title": "Arion Microwave with Grill, Digital Control, 30 Liter,1520 Watt Microwave Capacity, AR-MWD-30 S Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "",
-    "price": 5898,
+    "price": 6499,
     "img": "https://m.media-amazon.com/images/I/31FEi1t-Y3L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HGRKTLWY?tag=fineartslab-21",
     "active": true,
@@ -789,7 +789,7 @@
     "title": "BLACK STONE BS-25 U Digital Microwave Oven, 25L, 1320W, 8 Programs | Model BS-25 U",
     "warranty": "15 يوم إرجاع مجاني من أمازون | ضمان سنتين من الوكيل",
     "ship": "",
-    "price": 6845,
+    "price": 5818.25,
     "img": "https://m.media-amazon.com/images/I/31lzmjyV8tL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HR6MFP98?tag=fineartslab-21",
     "active": true,
@@ -952,7 +952,7 @@
     "lastGood": "2026-11-23",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 60,
+    "oosCount": 61,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-23"
@@ -976,7 +976,7 @@
     "lastGood": "2026-12-21",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-22"
@@ -1082,7 +1082,7 @@
     "title": "BLACK STONE BS-30 U Digital Microwave Oven, 30L, 1440W, 8 Programs | Model BS-30 U",
     "warranty": "15 يوم إرجاع مجاني من أمازون | ضمان سنتين من الوكيل",
     "ship": "",
-    "price": 8160,
+    "price": 6936,
     "img": "https://m.media-amazon.com/images/I/319Z4wuMAdL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HR67VVQP?tag=fineartslab-21",
     "active": true,
@@ -1112,7 +1112,7 @@
     "lastGood": "2026-12-15",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-23"
@@ -1150,7 +1150,7 @@
     "title": "BLACK STONE BS-34 U Digital Microwave Oven, 34L, 1500W, 8 Programs | Model BS-34 U",
     "warranty": "15 يوم إرجاع مجاني من أمازون | ضمان سنتين من الوكيل",
     "ship": "",
-    "price": 8555,
+    "price": 7271.75,
     "img": "https://m.media-amazon.com/images/I/319Z4wuMAdL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HR6Q8PN8?tag=fineartslab-21",
     "active": true,
@@ -1202,7 +1202,7 @@
     "lastGood": "2026-11-29",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 46,
+    "oosCount": 47,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-11-29"
@@ -1289,13 +1289,13 @@
     "price": 8799,
     "img": "https://m.media-amazon.com/images/I/41-GnJ+4zkL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FLWXLS2F?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-19",
     "lastGood": "2026-12-22",
     "source": "scrape",
-    "missCount": 2,
+    "missCount": 3,
     "oosCount": 0,
-    "reason": null
+    "reason": "not-found"
   },
   {
     "asin": "B0G1ZD611B",
@@ -1360,7 +1360,7 @@
     "lastGood": "2026-12-04",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 39,
+    "oosCount": 40,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-23"
@@ -1398,7 +1398,7 @@
     "title": "BLACK STONE BS-42 G Digital Touch Microwave Oven with Grill, 42L, 1600W | Model BS-42 G",
     "warranty": "15 يوم إرجاع مجاني من أمازون | ضمان سنتين من الوكيل",
     "ship": "",
-    "price": 9780,
+    "price": 8313,
     "img": "https://m.media-amazon.com/images/I/31Or7PiKv-L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HR6KXRHL?tag=fineartslab-21",
     "active": true,
@@ -1428,7 +1428,7 @@
     "lastGood": "2026-11-22",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 62,
+    "oosCount": 63,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-23"
@@ -1518,7 +1518,7 @@
     "lastGood": "2026-11-27",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 50,
+    "oosCount": 51,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-23"
@@ -1632,7 +1632,7 @@
     "lastGood": "2026-11-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 64,
+    "oosCount": 65,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-22",
     "lastSeenOut": "2026-12-23"
@@ -1679,7 +1679,7 @@
     "lastGood": "2026-12-03",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 41,
+    "oosCount": 42,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-23"
@@ -1726,7 +1726,7 @@
     "lastGood": "2026-12-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-20"
@@ -1772,7 +1772,7 @@
     "lastGood": "2026-11-27",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 50,
+    "oosCount": 51,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-23"
@@ -1841,7 +1841,7 @@
     "lastGood": "2026-12-21",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-23"
@@ -1888,7 +1888,7 @@
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 41,
+    "oosCount": 42,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-04"
@@ -1912,7 +1912,7 @@
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-16"
@@ -1936,7 +1936,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-21"
@@ -1982,7 +1982,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 33,
+    "oosCount": 34,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-08"
@@ -2050,7 +2050,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-23"
@@ -2231,7 +2231,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-23"
@@ -2247,7 +2247,7 @@
     "title": "BLACK STONE BS-20 Microwave Oven, 20L, 1100W | Model BS-20",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "",
-    "price": 5040,
+    "price": 4284,
     "img": "https://m.media-amazon.com/images/I/31nozZoGBsL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HR6GQG8P?tag=fineartslab-21",
     "active": true,
@@ -2365,7 +2365,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 51,
+    "oosCount": 52,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-23"
@@ -2499,7 +2499,7 @@
     "lastGood": "2026-12-19",
     "source": "search",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-19"
