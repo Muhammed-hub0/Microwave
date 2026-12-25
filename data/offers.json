@@ -18,7 +18,7 @@
     "lastGood": "2026-12-23",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-25",
     "outOfStockSince": "2026-12-23"
@@ -42,8 +42,10 @@
     "lastGood": "2026-12-25",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-25",
+    "lastSeenOut": "2026-12-25"
   },
   {
     "asin": "B099SDRZD1",
@@ -64,7 +66,7 @@
     "lastGood": "2026-11-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 71,
+    "oosCount": 72,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-22",
     "lastSeenOut": "2026-12-25"
@@ -110,7 +112,7 @@
     "lastGood": "2026-11-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 71,
+    "oosCount": 72,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-22",
     "lastSeenOut": "2026-12-25"
@@ -134,7 +136,7 @@
     "lastGood": "2026-12-22",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-25",
     "outOfStockSince": "2026-12-22"
@@ -158,7 +160,7 @@
     "lastGood": "2026-12-04",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 46,
+    "oosCount": 47,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-25",
     "outOfStockSince": "2026-12-05"
@@ -182,7 +184,7 @@
     "lastGood": "2026-12-17",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-18",
     "lastSeenOut": "2026-12-25"
@@ -354,7 +356,7 @@
     "title": "JAC Microwave, Black, 25 Liters, Digital, with Grill",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "",
-    "price": 5150.9,
+    "price": 5279,
     "img": "https://m.media-amazon.com/images/I/31uFb7HJ8gL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09KVGFX85?tag=fineartslab-21",
     "active": true,
@@ -399,18 +401,17 @@
     "title": "Fresh Microwave Digital 25 L silver/FMW-25KC-SW",
     "warranty": "15 يوم إرجاع مجاني من أمازون | ضمان سنتين من الوكيل",
     "ship": "",
-    "price": 5699,
+    "price": 5999,
     "img": "https://m.media-amazon.com/images/I/01LiTW81OdL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B01LSOACNG?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-19",
-    "lastGood": "2026-12-09",
+    "lastGood": "2026-12-25",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 37,
-    "reason": "out-of-stock",
-    "lastSeenOut": "2026-12-25",
-    "outOfStockSince": "2026-12-10"
+    "oosCount": 0,
+    "reason": null,
+    "lastSeenOut": "2026-12-25"
   },
   {
     "asin": "B0BD28SYRD",
@@ -431,7 +432,7 @@
     "lastGood": "2026-12-02",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 49,
+    "oosCount": 50,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-25"
@@ -521,7 +522,7 @@
     "lastGood": "2026-12-22",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-25",
     "outOfStockSince": "2026-12-22"
@@ -545,7 +546,7 @@
     "lastGood": "2026-12-07",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 41,
+    "oosCount": 42,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-25"
@@ -605,7 +606,7 @@
     "title": "Arion Microwave with Grill, Digital Control, 25 Liters, 1320 Watts, AR-MWD-25 S, Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون | ضمان سنتين من الوكيل",
     "ship": "",
-    "price": 5999,
+    "price": 5498,
     "img": "https://m.media-amazon.com/images/I/31HGCUMM50L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HGSB78XR?tag=fineartslab-21",
     "active": true,
@@ -635,7 +636,7 @@
     "lastGood": "2026-12-02",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 49,
+    "oosCount": 50,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-25"
@@ -676,14 +677,13 @@
     "price": 6499,
     "img": "https://m.media-amazon.com/images/I/413cqfpMotL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08Z8G1QY3?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-19",
-    "lastGood": "2026-12-20",
+    "lastGood": "2026-12-25",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 16,
-    "reason": "out-of-stock",
-    "outOfStockSince": "2026-12-20",
+    "oosCount": 0,
+    "reason": null,
     "lastSeenOut": "2026-12-25"
   },
   {
@@ -728,7 +728,7 @@
     "lastGood": "2026-12-17",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-25",
     "outOfStockSince": "2026-12-17"
@@ -951,7 +951,7 @@
     "lastGood": "2026-11-23",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 67,
+    "oosCount": 68,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-25"
@@ -975,7 +975,7 @@
     "lastGood": "2026-12-21",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-25",
     "outOfStockSince": "2026-12-22"
@@ -1111,7 +1111,7 @@
     "lastGood": "2026-12-15",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 30,
+    "oosCount": 31,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-25"
@@ -1201,7 +1201,7 @@
     "lastGood": "2026-11-29",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 53,
+    "oosCount": 54,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-25",
     "outOfStockSince": "2026-11-29"
@@ -1239,7 +1239,7 @@
     "title": "Kenwood 30l microwave oven with grill, digital display, 5 power levels, defrost function, auto menu, 95 minutes timer, clock function 1000w mwm30.000bk black/silver- (international warranty)",
     "warranty": "15 يوم إرجاع مجاني من أمازون | ضمان دولي",
     "ship": "",
-    "price": 8370,
+    "price": 8389.73,
     "img": "https://m.media-amazon.com/images/I/41QjRU2GYyL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08Z8BZD4R?tag=fineartslab-21",
     "active": true,
@@ -1292,7 +1292,7 @@
     "firstSeen": "2026-11-19",
     "lastGood": "2026-12-22",
     "source": "scrape",
-    "missCount": 9,
+    "missCount": 10,
     "oosCount": 0,
     "reason": "not-found"
   },
@@ -1359,7 +1359,7 @@
     "lastGood": "2026-12-04",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 46,
+    "oosCount": 47,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-25"
@@ -1427,7 +1427,7 @@
     "lastGood": "2026-11-22",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 69,
+    "oosCount": 70,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-25"
@@ -1517,7 +1517,7 @@
     "lastGood": "2026-11-27",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 57,
+    "oosCount": 58,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-25"
@@ -1601,7 +1601,7 @@
     "title": "Samsung Microwave oven 40 L, Tact & Dial, LED Display, Black (local warranty)",
     "warranty": "15 يوم إرجاع مجاني من أمازون | ضمان سنة من الوكيل",
     "ship": "",
-    "price": 11949,
+    "price": 11999,
     "img": "https://m.media-amazon.com/images/I/31+1GgT68zL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D1SBJDFZ?tag=fineartslab-21",
     "active": true,
@@ -1631,7 +1631,7 @@
     "lastGood": "2026-11-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 71,
+    "oosCount": 72,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-22",
     "lastSeenOut": "2026-12-25"
@@ -1647,7 +1647,7 @@
     "title": "LG MH8265DIS Smart Inverter Microwave With Grill - 1200 Watt, 42 Liters, Black-(International warranty)",
     "warranty": "15 يوم إرجاع مجاني من أمازون | ضمان دولي",
     "ship": "",
-    "price": 12749,
+    "price": 12699,
     "img": "https://m.media-amazon.com/images/I/21cFBFe+6TL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B094HJ4JSH?tag=fineartslab-21",
     "active": true,
@@ -1678,7 +1678,7 @@
     "lastGood": "2026-12-03",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 48,
+    "oosCount": 49,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-25"
@@ -1725,7 +1725,7 @@
     "lastGood": "2026-12-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-25",
     "outOfStockSince": "2026-12-20"
@@ -1771,7 +1771,7 @@
     "lastGood": "2026-11-27",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 57,
+    "oosCount": 58,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-25"
@@ -1840,7 +1840,7 @@
     "lastGood": "2026-12-21",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-25"
@@ -1887,7 +1887,7 @@
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 48,
+    "oosCount": 49,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-25",
     "outOfStockSince": "2026-12-04"
@@ -1911,7 +1911,7 @@
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 30,
+    "oosCount": 31,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-25",
     "outOfStockSince": "2026-12-16"
@@ -1935,7 +1935,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-25",
     "outOfStockSince": "2026-12-21"
@@ -1981,7 +1981,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 40,
+    "oosCount": 41,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-25",
     "outOfStockSince": "2026-12-08"
@@ -2027,8 +2027,10 @@
     "lastGood": "2026-12-25",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-25",
+    "lastSeenOut": "2026-12-25"
   },
   {
     "asin": "B0FMQD7D7R",
@@ -2049,7 +2051,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-25"
@@ -2117,7 +2119,7 @@
     "lastGood": "2026-12-24",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-25",
     "outOfStockSince": "2026-12-24"
@@ -2223,17 +2225,16 @@
     "title": "HELLER Built-In Microwave With Gril Digital 34 Liter 1000 Watt 10 Menus, 5 Power Levels, Fan Convection, Express Cook, Multi Cooking, Temperature Sensor (ELaraby Warranty) Black HMBN-34GC-BK",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "",
-    "price": 14669,
+    "price": 18375,
     "img": "https://m.media-amazon.com/images/I/21n-iyPXfnL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GJMWKTTW?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-22",
-    "lastGood": "2026-12-21",
+    "lastGood": "2026-12-25",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
-    "reason": "out-of-stock",
-    "outOfStockSince": "2026-12-22",
+    "oosCount": 0,
+    "reason": null,
     "lastSeenOut": "2026-12-25"
   },
   {
@@ -2291,7 +2292,7 @@
     "title": "Castle MW8025 Microwave, 900 Watt, 25 Liter - Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "",
-    "price": 4978.25,
+    "price": 4553.46,
     "img": "https://m.media-amazon.com/images/I/41d136bES3L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DHW42QRG?tag=fineartslab-21",
     "active": true,
@@ -2365,7 +2366,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 58,
+    "oosCount": 59,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-25"
@@ -2499,7 +2500,7 @@
     "lastGood": "2026-12-19",
     "source": "search",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-25",
     "outOfStockSince": "2026-12-19"
