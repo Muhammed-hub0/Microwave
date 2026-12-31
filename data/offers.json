@@ -18,7 +18,7 @@
     "lastGood": "2026-12-23",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-31",
     "outOfStockSince": "2026-12-23"
@@ -65,7 +65,7 @@
     "lastGood": "2026-11-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 87,
+    "oosCount": 88,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-22",
     "lastSeenOut": "2026-12-31"
@@ -111,7 +111,7 @@
     "lastGood": "2026-11-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 87,
+    "oosCount": 88,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-22",
     "lastSeenOut": "2026-12-31"
@@ -127,7 +127,7 @@
     "title": "Fresh FMW-20MC-S Microwave Oven, 700 W, 20 Liters - Silver",
     "warranty": "15 يوم إرجاع مجاني من أمازون | ضمان سنة من الوكيل",
     "ship": "",
-    "price": 3874,
+    "price": 3921,
     "img": "https://m.media-amazon.com/images/I/31rqBpoVV4L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B093FT4SHL?tag=fineartslab-21",
     "active": true,
@@ -158,7 +158,7 @@
     "lastGood": "2026-12-04",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 62,
+    "oosCount": 63,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-31",
     "outOfStockSince": "2026-12-05"
@@ -182,7 +182,7 @@
     "lastGood": "2026-12-17",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 40,
+    "oosCount": 41,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-18",
     "lastSeenOut": "2026-12-31"
@@ -316,7 +316,7 @@
     "lastGood": "2026-12-26",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-31",
     "outOfStockSince": "2026-12-26"
@@ -431,7 +431,7 @@
     "lastGood": "2026-12-02",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 65,
+    "oosCount": 66,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-31"
@@ -522,7 +522,7 @@
     "lastGood": "2026-12-22",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-31",
     "outOfStockSince": "2026-12-22"
@@ -546,7 +546,7 @@
     "lastGood": "2026-12-07",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 57,
+    "oosCount": 58,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-31"
@@ -636,7 +636,7 @@
     "lastGood": "2026-12-02",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 65,
+    "oosCount": 66,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-31"
@@ -705,7 +705,7 @@
     "lastGood": "2026-12-26",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-31",
     "outOfStockSince": "2026-12-26"
@@ -729,7 +729,7 @@
     "lastGood": "2026-12-17",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 41,
+    "oosCount": 42,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-31",
     "outOfStockSince": "2026-12-17"
@@ -775,7 +775,7 @@
     "lastGood": "2026-12-29",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-29",
     "lastSeenOut": "2026-12-31"
@@ -954,7 +954,7 @@
     "lastGood": "2026-11-23",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 83,
+    "oosCount": 84,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-31"
@@ -978,7 +978,7 @@
     "lastGood": "2026-12-21",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-31",
     "outOfStockSince": "2026-12-22"
@@ -1114,7 +1114,7 @@
     "lastGood": "2026-12-15",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 46,
+    "oosCount": 47,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-31"
@@ -1204,7 +1204,7 @@
     "lastGood": "2026-11-29",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 69,
+    "oosCount": 70,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-31",
     "outOfStockSince": "2026-11-29"
@@ -1273,7 +1273,7 @@
     "lastGood": "2026-12-26",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-31",
     "outOfStockSince": "2026-12-26"
@@ -1296,7 +1296,7 @@
     "firstSeen": "2026-11-19",
     "lastGood": "2026-12-22",
     "source": "scrape",
-    "missCount": 25,
+    "missCount": 26,
     "oosCount": 0,
     "reason": "not-found"
   },
@@ -1430,7 +1430,7 @@
     "lastGood": "2026-11-22",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 85,
+    "oosCount": 86,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-31"
@@ -1520,7 +1520,7 @@
     "lastGood": "2026-11-27",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 73,
+    "oosCount": 74,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-31"
@@ -1634,7 +1634,7 @@
     "lastGood": "2026-11-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 87,
+    "oosCount": 88,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-22",
     "lastSeenOut": "2026-12-31"
@@ -1681,7 +1681,7 @@
     "lastGood": "2026-12-03",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 64,
+    "oosCount": 65,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-31"
@@ -1728,7 +1728,7 @@
     "lastGood": "2026-12-19",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 33,
+    "oosCount": 34,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-31",
     "outOfStockSince": "2026-12-20"
@@ -1752,7 +1752,7 @@
     "lastGood": "2026-12-29",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-29",
     "lastSeenOut": "2026-12-31"
@@ -1776,7 +1776,7 @@
     "lastGood": "2026-11-27",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 73,
+    "oosCount": 74,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-31"
@@ -1845,7 +1845,7 @@
     "lastGood": "2026-12-21",
     "source": "scrape",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-31"
@@ -1869,7 +1869,7 @@
     "lastGood": "2026-12-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-31",
     "outOfStockSince": "2026-12-30"
@@ -1893,7 +1893,7 @@
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 64,
+    "oosCount": 65,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-31",
     "outOfStockSince": "2026-12-04"
@@ -1917,7 +1917,7 @@
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 46,
+    "oosCount": 47,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-31",
     "outOfStockSince": "2026-12-16"
@@ -1941,7 +1941,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-31",
     "outOfStockSince": "2026-12-21"
@@ -1979,18 +1979,17 @@
     "title": "SHARP Microwave Grill 25 Liter 900 Watt Digital Touch Control, ECO Energy, Defrost Function, 6 Menus, 11 Levels Power Silver R-250MGR-SL2",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "",
-    "price": 8626,
+    "price": 8939,
     "img": "https://m.media-amazon.com/images/I/31AbLj7EMNL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DNN26TN1?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-22",
-    "lastGood": "2026-12-08",
+    "lastGood": "2026-12-31",
     "source": "search",
     "missCount": 0,
-    "oosCount": 56,
-    "reason": "out-of-stock",
-    "lastSeenOut": "2026-12-31",
-    "outOfStockSince": "2026-12-08"
+    "oosCount": 0,
+    "reason": null,
+    "lastSeenOut": "2026-12-31"
   },
   {
     "asin": "B0FY3JCNH4",
@@ -2056,7 +2055,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-31"
@@ -2072,17 +2071,16 @@
     "title": "Fresh FMW-28ECB Microwave Oven 28L, Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "",
-    "price": 6272,
+    "price": 6150,
     "img": "https://m.media-amazon.com/images/I/31FcsDju4hL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B01LQ92QAU?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-22",
-    "lastGood": "2026-12-26",
+    "lastGood": "2026-12-31",
     "source": "search",
     "missCount": 0,
-    "oosCount": 14,
-    "reason": "out-of-stock",
-    "outOfStockSince": "2026-12-26",
+    "oosCount": 0,
+    "reason": null,
     "lastSeenOut": "2026-12-31"
   },
   {
@@ -2126,7 +2124,7 @@
     "lastGood": "2026-12-24",
     "source": "search",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-31",
     "outOfStockSince": "2026-12-24"
@@ -2240,7 +2238,7 @@
     "lastGood": "2026-12-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-31",
     "outOfStockSince": "2026-12-27"
@@ -2374,7 +2372,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 74,
+    "oosCount": 75,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-31"
@@ -2508,7 +2506,7 @@
     "lastGood": "2026-12-19",
     "source": "search",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-31",
     "outOfStockSince": "2026-12-19"
